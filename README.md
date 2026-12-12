@@ -1,3 +1,8 @@
+![badge](https://make.fun/badge/best-maze-game-20261212-1200.svg)
+![rank](https://make.fun/badge/best-maze-game-20261212-1200/yoyol-a/starlight-maze/rank.svg)
+![reward](https://make.fun/badge/best-maze-game-20261212-1200/yoyol-a/starlight-maze/reward.svg)
+[Make the best maze game](https://make.fun/bounty/best-maze-game-20261212-1200)
+
 # Starlight Maze 星光迷宫
 
 一款在浏览器中离线运行的迷宫小游戏：穿过星光迷宫，找到出口。
